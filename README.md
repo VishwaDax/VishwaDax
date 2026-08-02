@@ -13,7 +13,7 @@
 
 Software Developer with **2+ years of experience** designing, building, and deploying scalable web applications, REST APIs, and cloud-based solutions. I work across the full stack — **JavaScript, React.js, Node.js, Python, PHP, Laravel** — with hands-on production experience in **Firebase, MySQL, and Google Cloud Platform**.
 
-- 💼 Software Developer @ **Trident Solutions Pvt. Ltd.** (Jan 2024 – present)
+- 💼 Software Developer @ **Trident Solutions Pvt. Ltd.** (Jan 2024 –May 2026)
 - 🚀 Cut feature-integration time by **90%** through REST API integration work across 3 projects
 - ⚡ Improved application response times by **85%** via MySQL/Firebase query and workflow optimization
 - 🛡️ Owned production deployments with **100% uptime**, resolving critical incidents in ~1 hour on average
@@ -60,6 +60,7 @@ Software Developer with **2+ years of experience** designing, building, and depl
 - Python (Basic) — CodeChef
 - **Finalist, Smart India Hackathon 2022**
 - Nupro 2020 Code Galidator Award
+-  Top 50, Prompt War by H2S
 
 ---
 
