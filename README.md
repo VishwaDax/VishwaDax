@@ -13,7 +13,7 @@
 
 - 🎯 Currently focused on **API design, performance optimization, and secure backend systems**
 - 💼 Based in **Chennai, India**
-- 🛠️ Comfortable moving across the stack — from **iOS/Objective-C** to **Python** and **JavaScript** backends
+- 🛠️ Comfortable moving across the stack — from **Python? Flask** to **Laravel** and **Node.js/React.js** backends
 - 🌱 Always sharpening skills in cloud-ready architecture and scalable systems design
 - 📫 Reach me at **vishwavengadeshd@gmail.com**
 
@@ -24,7 +24,6 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Objective--C-3E4C5A?style=flat-square&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
